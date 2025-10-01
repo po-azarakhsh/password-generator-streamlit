@@ -47,11 +47,3 @@ This project provides three different password generation strategies:
   - **Custom `.txt` file** uploaded by the user
 
 ---
-
-## ⚙️ Installation
-
-1. Clone this repository:
-
-```bash
-git clone https://github.com/your-username/password-generator.git
-cd password-generator
